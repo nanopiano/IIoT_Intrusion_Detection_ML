@@ -78,8 +78,12 @@ The validation F1-score was `0.9999`, and the selected decision threshold was `0
 
 ## Notebooks
 
-- [`notebooks/01_wustl_iiot_exploratory_analysis.ipynb`](notebooks/01_wustl_iiot_exploratory_analysis.ipynb) - dataset structure, feature statistics, missing values, class balance, correlations, and exploratory analysis.
-- [`notebooks/02_mlp_vs_xgboost_intrusion_detection.ipynb`](notebooks/02_mlp_vs_xgboost_intrusion_detection.ipynb) - preprocessing, sampling, model selection, threshold selection, testing, and model comparison.
+Run the notebooks in the following order:
+
+| Notebook | Purpose | Includes |
+|---|---|---|
+| [`01_wustl_iiot_exploratory_analysis.ipynb`](notebooks/01_wustl_iiot_exploratory_analysis.ipynb) | **Exploration only** | Dataset structure, feature statistics, missing values, class balance, correlations, and exploratory visualizations. |
+| [`02_mlp_vs_xgboost_intrusion_detection.ipynb`](notebooks/02_mlp_vs_xgboost_intrusion_detection.ipynb) | **Exploration and machine learning** | Exploratory data analysis plus preprocessing, sampling, MLP and XGBoost training, threshold selection, testing, and model comparison. |
 
 ## Requirements
 
