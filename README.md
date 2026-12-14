@@ -2,7 +2,6 @@
 
 An end-to-end machine learning project for detecting attacks in industrial IoT network traffic using the WUSTL-IIOT-2021 dataset. The project combines data exploration and preprocessing with a comparison of a Multi-Layer Perceptron (MLP) and XGBoost.
 
-This repository documents the work completed for CSEC 520/CSEC 620 Lab 3: Cyber Analytics and Machine Learning.
 
 ## Project Results
 
