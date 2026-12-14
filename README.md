@@ -48,7 +48,12 @@ The dataset is not stored in this repository. Download `WUSTL-IIOT-2021.csv` and
 
 ## MLP Configuration
 
-The selected MLP configuration was:
+The MLP configuration was selected by a manual hyperparameter comparison, not by a
+hyperparameter-optimization library. The notebook trained five predefined MLP
+configurations and selected the configuration that achieved the highest validation
+F1-score; each configuration's decision threshold was also selected by maximizing
+F1 on the validation set. The test set remained untouched. The selected
+configuration was:
 
 - Hidden layers: `(128, 128)`
 - Activation: `tanh`
