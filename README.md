@@ -35,7 +35,7 @@ The dataset is not stored in this repository. Download `WUSTL-IIOT-2021.csv` and
 ## Workflow
 
 1. Explore data types, feature ranges, missing values, class balance, and feature correlations.
-2. Remove non-generalizable fields and incomplete records.
+2. Remove high correlation fields and incomplete records.
 3. Keep `Target` as the binary label and remove `Traffic` from model inputs.
 4. Split the cleaned data with a stratified 70%/15%/15% train, validation, and test split.
 5. Undersample only the training set to a 1:3 attack-to-normal ratio.
